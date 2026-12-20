@@ -41,6 +41,7 @@ const char *kEndpointKey = "generator/endpoint";
 const char *kModelKey = "generator/model";
 const char *kApiKeyKey = "generator/apiKey";
 const int kTimeout = 180000;
+const int kPromptMaxLength =  15000;
 
 // units that need a file of the user (neural models, impulse responses),
 // record, show or play something rather than shape the sound
@@ -393,7 +394,7 @@ QString PresetGenerator::send(Request kind, const QString& system, const QString
         {QStringLiteral("model"), m_model},
         {QStringLiteral("messages"),
          QJsonArray{
-             QJsonObject{{QStringLiteral("role"), QStringLiteral("system")}, {QStringLiteral("content"), system}},
+             QJsonObject{{QStringLiteral("role"), QStringLiteral("system")}, {QStringLiteral("content"), system.left(kPromptMaxLength-user.length()-100)}},
              QJsonObject{{QStringLiteral("role"), QStringLiteral("user")}, {QStringLiteral("content"), user}},
          }},
     };
