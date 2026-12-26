@@ -134,6 +134,16 @@ The source layout, the notes on the engine's JSON-RPC protocol and how
 guitariqx protects the engine are in the
 [development documentation](https://kleag.github.io/guitariqx/development/).
 
+## Use of AI
+
+guitariqx is developed with the aid of AI: much of its code, tests and
+documentation is written with [Claude Code](https://claude.com/claude-code),
+Anthropic's coding assistant, under the direction of the author. The commits
+made with it carry a `Co-Authored-By: Claude` line.
+
+This is separate from the preset and drum generators, which are features
+that call a language model only when you use them.
+
 ## Status
 
 Tested with Qt 6.10 on x86_64 against guitarix 0.47.0 (also built with
