@@ -8,6 +8,7 @@ copyright: Copyright &copy; 2026 Gaël de Chalendar, GPL-2.0-or-later
 
 theme:
   name: material
+  custom_dir: overrides  # adds the visit counter
   logo: images/guitariqx.svg
   favicon: images/guitariqx.svg
   palette:
