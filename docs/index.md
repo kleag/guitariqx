@@ -36,6 +36,10 @@ interface, with its touch screen, a laptop or a tablet as the interface.
 Get it from the [installation page](install.md), then see
 [how to run it](usage.md).
 
+Tell how you use guitariqx, ask a question or suggest an idea in the
+[Discussions](https://github.com/kleag/guitariqx/discussions), in English or in French.
+To report a bug, open an [issue](https://github.com/kleag/guitariqx/issues).
+
 guitariqx is [developed with the aid of AI](development.md#use-of-ai).
 
 guitariqx is free software under the GNU General Public License, version 2
