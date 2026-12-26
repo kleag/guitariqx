@@ -252,6 +252,13 @@ Rectangle {
                     onTriggered: root.connectRequested()
                 }
                 LiveMenuItem {
+                    // not without a desktop (eglfs, linuxfb): no browser there
+                    text: qsTr("Give feedback ...")
+                    visible: root.canToggleFullScreen
+                    height: visible ? implicitHeight : 0
+                    onTriggered: Qt.openUrlExternally("https://github.com/kleag/guitariqx/discussions")
+                }
+                LiveMenuItem {
                     text: root.fullScreen ? qsTr("Leave full screen") : qsTr("Full screen")
                     visible: root.canToggleFullScreen
                     height: visible ? implicitHeight : 0
