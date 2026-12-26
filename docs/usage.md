@@ -30,6 +30,10 @@ dialog. "Full screen" in the top bar menu (⋮), or F11, switches between
 full screen and a window at any time (not under `eglfs` or `linuxfb`, which
 are always full screen). guitariqx reconnects by itself when the engine restarts.
 
+**Give feedback ...** in the same menu opens the
+[Discussions](https://github.com/kleag/guitariqx/discussions) in the browser (not under
+`eglfs` or `linuxfb`, which have none).
+
 guitariqx remembers the last engine, the window size and the tuner's "mute
 while tuning" option, with the recent folders of the file chooser, in
 `~/.config/guitarix/guitariqx.conf`.
