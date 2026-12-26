@@ -134,6 +134,12 @@ The source layout, the notes on the engine's JSON-RPC protocol and how
 guitariqx protects the engine are in the
 [development documentation](https://kleag.github.io/guitariqx/development/).
 
+## Questions and feedback
+
+Tell how you use guitariqx, ask a question or suggest an idea in the
+[Discussions](https://github.com/kleag/guitariqx/discussions), in English or in French.
+To report a bug, open an [issue](https://github.com/kleag/guitariqx/issues).
+
 ## Use of AI
 
 guitariqx is developed with the aid of AI: much of its code, tests and

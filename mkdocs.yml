@@ -38,6 +38,7 @@ nav:
   - Usage: usage.md
   - Features: features.md
   - Development: development.md
+  - Discussions: https://github.com/kleag/guitariqx/discussions
 
 markdown_extensions:
   - admonition
